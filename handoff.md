@@ -17,7 +17,7 @@ Covalent bonds include both equal and unequal sharing. The transfer forms ions. 
 
 The circles count valence electrons. They do not show actual electron trajectories. The NaCl crystal is a small fragment. Colors identify sodium in blue, chloride in green, oxygen in red and hydrogen in white. Distances, speeds and particle sizes are illustrative.
 
-The course references are Ch 02.docx.doc.md, section 2.2 E–G, and Shier, Hole’s Human Anatomy & Physiology, 15th edition, Chapter 2 PowerPoint slides 12–26. All examples use original wording and renders.
+The course references are Ch 02.docx.doc.md, section 2.2 E–G, and Chapter 2 lecture slides 12–26. All examples use original wording and renders.
 
 - [2.2 Chemical Bonds](https://openstax.org/books/anatomy-and-physiology-2e/pages/2-2-chemical-bonds)
 - [2.3 Chemical Reactions](https://openstax.org/books/anatomy-and-physiology-2e/pages/2-3-chemical-reactions)
