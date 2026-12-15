@@ -1,0 +1,66 @@
+Bonding of Atoms
+BIOL 2401  •  Chapter 2 Chemistry
+
+00:00:00.000  Bonding of Atoms
+Visual. A rotating salt lattice of blue sodium and green chloride sits among bent molecules with a red oxygen and two white hydrogens.
+00:00:01.000  When a salt crystal disappears in water, what breaks apart?
+00:00:04.793  The water molecules stay intact, but the sodium and chloride ions separate.
+00:00:09.720  To see why, follow the electrons.
+
+00:00:12.935  Valence electrons
+Visual. One gold dot surrounds sodium and seven surround chlorine. Only outer electrons appear. Circles represent shells, not electron paths.
+00:00:13.585  A neutral atom has as many electrons as protons.
+00:00:17.345  The electrons in the outermost shell are called valence electrons.
+00:00:21.659  Sodium has one, shown here in gold. Chlorine has seven.
+00:00:25.708  For many common elements, a full outer shell of eight is especially stable. Hydrogen needs only two.
+
+00:00:32.976  Electron transfer
+Visual. One dot crosses from sodium to chlorine. The resulting ions are labeled Na⁺ and Cl⁻. The full inner shell of sodium is omitted.
+00:00:33.626  Watch the gold electron move from sodium to chlorine in this simplified model.
+00:00:38.933  Sodium loses one negative charge, leaving a positive ion called a cation.
+00:00:44.380  Chlorine gains that electron and becomes chloride, a negative ion called an anion.
+00:00:50.178  Neither nucleus changes. Count the protons to identify the element.
+
+00:00:55.600  Ionic attraction
+Visual. Alternating blue and green ions assemble in a three-dimensional lattice with equal numbers of the two ions.
+00:00:56.250  An ionic bond is the electrical attraction between opposite charges.
+00:01:01.236  In solid table salt, each sodium ion attracts several neighboring chloride ions.
+00:01:07.086  The repeating pattern forms a crystal. The formula tells us there is one sodium for every chloride.
+
+00:01:14.033  Covalent bonds
+Visual. Two white hydrogen atoms share a pair. Two red oxygen atoms then appear with a double bond.
+00:01:14.683  Now bring two hydrogen atoms together. Each contributes one electron.
+00:01:19.649  The shared pair holds the atoms together in a single covalent bond.
+00:01:24.177  In an oxygen molecule, the two atoms share two pairs, shown by two lines.
+00:01:29.324  In both examples the identical atoms share equally. These bonds are nonpolar.
+
+00:01:35.258  Polar water
+Visual. Two white hydrogens attach to a red oxygen at an angle. Partial charges mark the ends of the molecule.
+00:01:35.908  In water, the red oxygen atom pulls shared electrons closer than either hydrogen does.
+00:01:42.013  Oxygen carries a partial negative charge. Each hydrogen carries a partial positive charge.
+00:01:48.556  Because water is bent, the bond polarities do not cancel.
+00:01:52.562  The whole molecule is polar, even though its total charge is zero.
+
+00:01:57.505  Hydrogen bonds
+Visual. A dotted connection comes and goes between a white hydrogen and a neighboring red oxygen. Both bent molecules stay intact.
+00:01:58.155  Look between two water molecules. A slightly positive hydrogen attracts the oxygen of its neighbor.
+00:02:05.000  The dotted bridge represents a hydrogen bond. It can break and form again as the molecules move.
+00:02:11.533  The solid links within each water molecule are stronger, polar covalent bonds.
+00:02:17.021  Hydrogen bonds also help hold complementary bases together in DNA.
+
+00:02:23.106  Dissolving salt
+Visual. Water surrounds two separated ions. Red oxygen points inward around blue sodium, and white hydrogen points inward around green chloride.
+00:02:23.756  Back at the crystal, water molecules surround the ions.
+00:02:27.463  The oxygen ends face positive sodium. The hydrogen ends face negative chloride.
+00:02:33.358  These attractions help separate the ions and keep them dispersed in water.
+00:02:38.048  Mobile ions carry electrical current. That is why dissolved salt makes an electrolyte solution.
+00:02:44.826  For each interaction, ask whether electrons are transferred, shared, or already distributed unevenly.
+
+Credits. Created by Dr. Victor Garcia Martinez, MSN-FNP, RN, Associate Professor, Lone Star College-North Harris. Narrated with Kokoro af_heart.
+
+Study scenarios
+Removing a negative charge leaves more protons than electrons. The sodium ion has eleven protons and ten electrons. It is still sodium because its nucleus has not changed.
+
+The atoms now attract the shared electrons equally. Each oxygen has the same pull, so the bond in molecular oxygen is nonpolar.
+
+As the molecules drift apart, the hydrogen bond between them weakens. Each molecule retains its two covalent bonds. Separating neighbors does not split water into hydrogen and oxygen.
